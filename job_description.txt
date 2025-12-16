@@ -1,0 +1,4 @@
+
+Looking for a candidate with strong Python, Machine Learning,
+Natural Language Processing, and data analysis skills.
+Experience with NLP libraries and ML frameworks is preferred.
